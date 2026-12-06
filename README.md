@@ -1,61 +1,100 @@
-# LPG-Accessibility-Household-Energy-Monitor
-## 🚧 Project Status: In Progress
+## LPG Accessibility & Household Energy Monitor
 
-This repository currently contains the project synopsis outlining the objectives, scope, methodology and proposed dashboard design of the project.
-
-The actual project development, including data cleaning, transformation, analysis and Power BI dashboard creation, is currently in progress.
-
-**The complete project, along with the final dashboard and key insights, will be uploaded soon. Stay tuned!**
-
-# India's LPG Accessibility & Household Energy Monitor
+An interactive Power BI dashboard designed to analyse LPG accessibility, household energy usage, booking patterns, consumer behaviour and delivery performance across India.
 
 ## 📌 Project Overview
-This project aims to analyse LPG distribution operations in India through an interactive Power BI dashboard.
 
-It focuses on LPG booking patterns, delivery performance, geographical distribution, payment behaviour and subsidy operations to identify operational trends and potential service delivery challenges.
+Access to Liquefied Petroleum Gas (LPG) plays an important role in household energy consumption. Understanding booking trends, consumer distribution, delivery performance and payment patterns can help identify operational trends and areas that require attention.
+
+This project uses Microsoft Power BI to transform LPG operational data into an interactive, multi-page dashboard that provides insights into booking activities, consumer patterns and distribution performance.
 
 ## 🎯 Project Objectives
-- Analyse LPG booking patterns across states and cities.
-- Evaluate successful and failed deliveries.
-- Compare performance across oil companies and distributors.
-- Examine payment methods and subsidy distribution.
-- Identify regions experiencing higher delivery delays.
-- Develop interactive dashboards to support data-driven insights.
+
+- Analyse LPG booking and consumer trends.
+- Understand household and commercial LPG consumption patterns.
+- Examine booking channels and payment preferences.
+- Monitor delivery performance and delivery status.
+- Explore geographical distribution and LPG accessibility.
+- Present meaningful insights through interactive visualizations.
 
 ## 🛠️ Tools & Technologies
-- Microsoft Excel – Initial data inspection and analysis.
-- Power Query – Data cleaning and transformation.
-- Microsoft Power BI – Dashboard development and visualization.
-- DAX – KPI calculations and analytical measures.
 
-## 📊 Project Dashboard
-The proposed dashboard will contain five pages:
+- **Microsoft Power BI** – Dashboard development and data visualization.
+- **Power Query** – Data cleaning and transformation.
+- **DAX** – Measures and calculations, where applicable.
+- **Excel** – Dataset handling.
 
-1. National LPG Operations Overview
-2. Geographic LPG Distribution Analysis
-3. LPG Delivery and Operational Performance
-4. Subsidy, Pricing and Payment Analysis
-5. Performance Monitoring and Action Centre
+## 🧹 Data Cleaning & Transformation
 
-## 📁 Project Structure
-- `01_Project_Documentation` – Project synopsis and documentation.
-- `02_Raw_Dataset` – Original dataset.
-- `03_Cleaned_Dataset` – Cleaned and transformed dataset.
-- `04_PowerBI_Dashboard` – Power BI dashboard file.
-- `05_Screenshots` – Dashboard screenshots and visualizations.
+Data preparation was performed using Power Query before developing the dashboard.
 
-## 📂 Dataset
-The project uses the LPG Operations dataset obtained from:
+Key activities included:
 
-[JNavin23 – LPG Operations Power BI Dashboard](https://github.com/JNavin23/lpg-operations-powerbi-dashboard/)
+- Handling missing and blank values.
+- Standardizing inconsistent categorical values.
+- Correcting spelling inconsistencies in delivery status.
+- Converting date columns into appropriate date formats.
+- Verifying numerical and categorical data types.
+- Preparing the dataset for analysis and visualization.
 
-**Data limitation:** The original data-generating source has not been independently verified. The dataset is treated as an unverified operational dataset and not as official government statistics.
+## 📊 Dashboard Structure
 
-## 🚀 Project Status
-Currently in progress. Data cleaning and preparation are being carried out using Microsoft Excel and Power Query.
+The project consists of four interactive report pages:
+
+### Page 1 – LPG Operations Overview
+Provides a high-level overview of LPG bookings, consumers, financial metrics and operational trends through KPI cards and visualizations.
+
+### Page 2 – Booking & Payment Analysis
+Explores booking channel distribution and payment patterns using visualizations such as funnel and waterfall charts.
+
+### Page 3 – Consumer & Delivery Insights
+Examines consumer distribution, delivery status and other operational patterns through visualizations including treemap, pie chart and analytical charts.
+
+### Page 4 – Final Interactive Dashboard
+Brings together key performance indicators, geographical analysis and trend visualizations into a consolidated dashboard for monitoring LPG accessibility and household energy operations.
+
+## 💡 Key Analytical Areas
+
+- Total LPG bookings and consumer distribution.
+- Booking channel performance.
+- Payment mode analysis.
+- LPG connection and consumer categories.
+- Delivery status distribution.
+- Geographical patterns across Indian states.
+- Trends in LPG operations over time.
+
+## 📁 Repository Contents
+
+- `README.md` – Project documentation.
+- `LPG_Accessibility_Dashboard.pbix` – Interactive Power BI dashboard.
+- `Synopsis.pdf` – Original project synopsis.
+- `Dashboard_Screenshots/` – Visual previews of the dashboard pages.
+
+## 🎓 Learning Outcomes
+
+Through this project, I gained practical experience in:
+
+- Data cleaning and transformation using Power Query.
+- Building interactive dashboards in Power BI.
+- Working with KPIs, filters and slicers.
+- Selecting appropriate visualizations for analytical objectives.
+- Exploring operational datasets and communicating insights.
+- Designing a multi-page dashboard with a consistent visual theme.
+
+## 📌 Project Status
+
+**Completed** – December 2026
+
+This project was developed as part of my Data Science and Analytics learning journey.
 
 ## 👩‍💻 Author
+
 **Shambhavi Allyadwar**
 
-Post Graduate Program in Data Science and Analytics  
-Imarticus Learning
+Aspiring Data Analyst | BCA Graduate | Data Science & Analytics Learner
+
+[GitHub](https://github.com/shambhaviallyadwar)
+
+---
+
+*This project is intended for educational and portfolio purposes. Findings are based on the dataset used in the project and should not be interpreted as official national LPG statistics.*
